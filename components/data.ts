@@ -265,8 +265,8 @@ const aboutMeData: AboutMeType = {
               icon: "tailwindcss",
             },
             {
-              name: "Chakra UI",
-              icon: "chakraui",
+              name: "Python",
+              icon: "python",
             },
             {
               name: "Bootstrap",
@@ -310,10 +310,6 @@ const aboutMeData: AboutMeType = {
             }
           ],
   learning: [
-              {
-                name: "Python",
-                icon: "python",
-              },
               {
                 name: "Django",
                 icon: "django",
@@ -513,6 +509,17 @@ const formalEducation: EducationType = {
 
 const certifications: (EducationType & {url:string})[] = [
   {
+    provider: "META X COURSERA",
+    title: "Programming in Python",
+    years: "2026",
+    description:
+    "Python programming course covering data types, control flow, functions, file handling and object-oriented programming.",
+    icons: [
+      {icon:meta, name: "meta icon"}, {icon: coursera, name: "coursera icon"}
+    ],
+    url: "https://coursera.org/share/bc14a5ad799b3e01d33957e7a216ddda"
+  },
+  {
     provider: "DATACOM X FORAGE",
     title: "Datacom Software Development Job Simulation",
     years: "2026",
@@ -531,7 +538,7 @@ const certifications: (EducationType & {url:string})[] = [
     description:
       "Front-end development program covering HTML, CSS, JavaScript, React, responsive design, version control, and modern web development.",
     icons: [{icon:meta, name: "meta icon"}, {icon: coursera, name: "coursera icon"}],
-    url: "https://www.coursera.org/account/accomplishments/specialization/HUDK7APL2L2D?utm_source=link&utm_medium=certificate&utm_content=cert_image&utm_campaign=sharing_cta&utm_product=prof"
+    url: "https://coursera.org/share/e899f743ca4ba81dc49583ec917b86e8"
   },
   {
     provider: "SCRIMBA X COURSERA",
@@ -540,7 +547,7 @@ const certifications: (EducationType & {url:string})[] = [
     description:
       "Practical TypeScript course covering types, interfaces, generics, and applying type safety to JavaScript applications.",
     icons: [{icon:scrimba, name: "scrimba icon"}, {icon:coursera, name: "coursera icon"}],
-    url:"https://www.coursera.org/account/accomplishments/verify/79ZUSWVWEJIJ?utm_source=link&utm_medium=certificate&utm_content=cert_image&utm_campaign=sharing_cta&utm_product=course"
+    url:"https://coursera.org/share/f709399a04fa80a916076854f7b619a2"
   },
   {
     provider: "SCRIMBA X COURSERA",
@@ -549,7 +556,7 @@ const certifications: (EducationType & {url:string})[] = [
     description:
       "Practical Tailwind CSS course focused on utility-first styling, responsive layouts, and building interfaces efficiently.",
     icons: [{icon:scrimba, name: "scrimba icon"}, {icon:coursera, name: "coursera icon"}],
-    url:"https://www.coursera.org/account/accomplishments/verify/LFDEAW3177O3?utm_source=link&utm_medium=certificate&utm_content=cert_image&utm_campaign=sharing_cta&utm_product=course"
+    url:"https://coursera.org/share/55e172922616cfddba459f8694761fca"
   },
   {
     provider: "DUOLINGO",

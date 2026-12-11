@@ -1,5 +1,5 @@
 import Image from "next/image";
-import pfp from "@/assets/pfp.jpeg";
+import pfp from "@/assets/abhijit-ghosh.webp";
 import {JSX} from "react";
 import {personalData, status} from "@/components/data";
 import Status from "@/components/Status";
