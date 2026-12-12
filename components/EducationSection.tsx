@@ -27,7 +27,7 @@ export default function EducationSection():JSX.Element {
 
       {/*//* Certifications */}
       <RetroPanel title="Certifications.md" delay={2}>
-        <div className="flex flex-col gap-4">
+        <div className="flex flex-col gap-4 max-h-130 md:max-h-96 overflow-y-auto pr-4">
           {certifications.map((certification, index) => (
             <EducationBlock key={index} {...certification} long={true} url={certification.url} delay={index ===0 ? 0.2 : 0.3 * index}/>
           ))}

@@ -28,7 +28,7 @@ export default function Panel ({children}: PanelProps): JSX.Element {
 
           {/*//* Image */}
           <div className="w-25 h-25 md:w-40 md:h-40 overflow-hidden border-3d border-4">
-            <Image className="w-full h-full" loading="eager" src={pfp} alt="abhi"/>
+            <Image className="w-full h-full scale-140 translate-y-3 md:translate-y-5" loading="eager" src={pfp} alt="abhi"/>
           </div>
 
           {/*//* Name, Title */}

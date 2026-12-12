@@ -27,6 +27,7 @@ import dinosaur from "@/assets/icons/dinosaur.webp";
 import meta from "@/assets/educationIcons/meta.webp";
 import coursera from "@/assets/educationIcons/coursera.webp";
 import scrimba from "@/assets/educationIcons/scrimba.webp";
+import google from "@/assets/educationIcons/google.webp";
 import makaut from "@/assets/educationIcons/makaut.webp";
 import det from "@/assets/educationIcons/det.webp";
 import gnit from "@/assets/educationIcons/gnit.webp";
@@ -508,6 +509,18 @@ const formalEducation: EducationType = {
 };
 
 const certifications: (EducationType & {url:string})[] = [
+  {
+    provider: "GOOGLE X COURSERA",
+    title: "Google AI Professional Certificate",
+    years: "2026",
+    description:
+      "Professional certificate covering practical AI applications in brainstorming, research, communication, content creation, data analysis and app building, with hands-on projects using generative AI tools.",
+    icons: [
+      { icon: google, name: "Google icon" },
+      { icon: coursera, name: "Coursera icon" }
+    ],
+    url: "https://coursera.org/share/b40947cf562be5e5bcffc33c9c68c425"
+  },
   {
     provider: "META X COURSERA",
     title: "Programming in Python",
